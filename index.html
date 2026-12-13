@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Confecciones Tauro · Tienda web</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div class="aviso">TU ESTILO, A TU MANERA · Conoce nuestra selección de ropa</div>
+
+<div class="cabecera-marca"><img src="images/header-marca.jpg" alt="Confecciones Tauro, pasión por confeccionar"></div>
+<header class="nav barra-nav">
+  <div class="wrap nav-inner">
+    <nav class="menu" aria-label="Principal">
+      <a href="#catalogo" class="activo">Novedades</a>
+      <a href="#catalogo">Mujer</a>
+      <a href="#catalogo">Hombre</a>
+      <a href="#catalogo">Esenciales</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="acciones">
+      <button class="icono-btn" aria-label="Buscar">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <button class="icono-btn" id="abrir-carrito" aria-label="Abrir carrito">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 7h14l-1.2 12.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9L5 7z"/><path d="M9 7V5.5a3 3 0 0 1 6 0V7"/></svg>
+        <span class="badge" id="contador" aria-live="polite">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="portada">
+    <div>
+      <p class="eyebrow">Confecciones Tauro / Ropa para tu día a día</p>
+      <h1 class="serif">Viste cómodo.<br>Siéntete tú.</h1>
+      <p class="lead">Prendas versátiles para esos planes que no necesitan ocasión. Descubre tu próximo favorito.</p>
+      <div class="cta-fila">
+        <a href="#catalogo" class="btn">Explorar colección
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        </a>
+        <small>Hecho para tu ritmo.</small>
+      </div>
+      <p class="nota"><b>01 —</b> Menos complicaciones. Más estilo.</p>
+    </div>
+    <div class="foto-hero" role="img" aria-label="Campaña de moda Confecciones Tauro"><img class="hero-img" src="images/hero-busos.jpg" alt="Prendas Confecciones Tauro">
+      <div class="etiqueta">ESTILO QUE VA CONTIGO</div>
+    </div>
+  </section>
+
+  <section class="seccion" id="catalogo">
+    <div class="wrap">
+      <div class="cabecera">
+        <div>
+          <p class="eyebrow">El armario empieza aquí</p>
+          <h2 class="serif">Encuentra tu próximo favorito</h2>
+        </div>
+        <a href="#catalogo" class="enlace">Ver toda la colección ↗</a>
+      </div>
+
+      <div class="filtros" role="group" aria-label="Filtrar por categoría">
+        <button class="filtro" aria-pressed="true" data-filtro="todo">Todo</button>
+        <button class="filtro" aria-pressed="false" data-filtro="mujer">Mujer</button>
+        <button class="filtro" aria-pressed="false" data-filtro="hombre">Hombre</button>
+        <button class="filtro" aria-pressed="false" data-filtro="esenciales">Esenciales</button>
+      </div>
+
+      <div class="grid-productos">
+        <article class="producto" data-cat="mujer hombre" data-id="leopardo" data-nombre="Busos leopardo" data-color="Floral leopardo" data-precio="60000" data-talla="">
+          <div class="foto"><span class="genero">Unisex</span><img id="foto-leopardo" src="images/sudadera-floral.jpg" alt="Busos floral leopardo"></div>
+          <div class="info">
+            <h3>Busos leopardo</h3>
+            <p class="meta">Unisex · <span class="color-activo">Floral leopardo</span></p>
+            <div class="swatches" role="radiogroup" aria-label="Color de la sudadera">
+              <button class="sw" role="radio" aria-checked="true" data-color="Floral leopardo" data-img="floral" data-precio="60000" style="background:linear-gradient(90deg,#e7a6c8,#8e9e7a,#c9c3b2)" aria-label="Floral leopardo"></button>
+              <button class="sw" role="radio" aria-checked="false" data-color="Azul leopardo" data-img="azul" data-precio="70000" style="background:#2e4a78" aria-label="Azul leopardo"></button>
+              <button class="sw" role="radio" aria-checked="false" data-color="Negro y rosa leopardo" data-img="rosa" data-precio="80000" style="background:linear-gradient(90deg,#1b1b1b 50%,#e77fae 50%)" aria-label="Negro y rosa leopardo"></button>
+            </div>
+            <div class="fila-precio"><span class="precio-valor">$60.000</span><div class="cantidad-card"><button class="menos-card" type="button" aria-label="Quitar uno">−</button><span class="qty">1</span><button class="mas-card" type="button" aria-label="Agregar uno">+</button></div></div>
+            <div class="tallas" role="group" aria-label="Talla"><button class="talla" aria-pressed="false" data-talla="XS">XS</button><button class="talla" aria-pressed="false" data-talla="S">S</button><button class="talla" aria-pressed="false" data-talla="M">M</button><button class="talla" aria-pressed="false" data-talla="L">L</button><button class="talla" aria-pressed="false" data-talla="XL">XL</button></div>
+            <p class="msg" aria-live="polite"></p>
+            <div class="compra"><button class="agregar">Agregar</button></div>
+          </div>
+        </article>
+        <article class="producto" data-cat="mujer esenciales" data-id="camisa" data-nombre="Camisa esencial" data-color="Crudo" data-precio="60000" data-talla="">
+          <div class="foto"><span class="genero">Mujer</span><img src="images/ilustraciones/camisa.svg" alt="Ilustración de camisa esencial"></div>
+          <div class="info">
+            <h3>Camisa esencial</h3>
+            <p class="meta">Mujer · <span class="color-activo">Crudo</span></p>
+            <div class="swatches swatches-vacio" aria-hidden="true"></div>
+            <div class="fila-precio"><span class="precio-valor">$60.000</span><div class="cantidad-card"><button class="menos-card" type="button" aria-label="Quitar uno">−</button><span class="qty">1</span><button class="mas-card" type="button" aria-label="Agregar uno">+</button></div></div>
+            <div class="tallas" role="group" aria-label="Talla"><button class="talla" aria-pressed="false" data-talla="XS">XS</button><button class="talla" aria-pressed="false" data-talla="S">S</button><button class="talla" aria-pressed="false" data-talla="M">M</button><button class="talla" aria-pressed="false" data-talla="L">L</button><button class="talla" aria-pressed="false" data-talla="XL">XL</button></div>
+            <p class="msg" aria-live="polite"></p>
+            <div class="compra"><button class="agregar">Agregar</button></div>
+          </div>
+        </article>
+        <article class="producto" data-cat="hombre esenciales" data-id="camiseta" data-nombre="Camiseta de todos los días" data-color="Negro" data-precio="65000" data-talla="">
+          <div class="foto"><span class="genero">Hombre</span><img src="images/ilustraciones/camiseta.svg" alt="Ilustración de camiseta"></div>
+          <div class="info">
+            <h3>Camiseta de todos los días</h3>
+            <p class="meta">Hombre · <span class="color-activo">Negro</span></p>
+            <div class="swatches swatches-vacio" aria-hidden="true"></div>
+            <div class="fila-precio"><span class="precio-valor">$65.000</span><div class="cantidad-card"><button class="menos-card" type="button" aria-label="Quitar uno">−</button><span class="qty">1</span><button class="mas-card" type="button" aria-label="Agregar uno">+</button></div></div>
+            <div class="tallas" role="group" aria-label="Talla"><button class="talla" aria-pressed="false" data-talla="XS">XS</button><button class="talla" aria-pressed="false" data-talla="S">S</button><button class="talla" aria-pressed="false" data-talla="M">M</button><button class="talla" aria-pressed="false" data-talla="L">L</button><button class="talla" aria-pressed="false" data-talla="XL">XL</button></div>
+            <p class="msg" aria-live="polite"></p>
+            <div class="compra"><button class="agregar">Agregar</button></div>
+          </div>
+        </article>
+        <article class="producto" data-cat="mujer" data-id="pantalon" data-nombre="Pantalón de corte recto" data-color="Arena" data-precio="75000" data-talla="">
+          <div class="foto"><span class="genero">Mujer</span><img src="images/ilustraciones/pantalon.svg" alt="Ilustración de pantalón"></div>
+          <div class="info">
+            <h3>Pantalón de corte recto</h3>
+            <p class="meta">Mujer · <span class="color-activo">Arena</span></p>
+            <div class="swatches swatches-vacio" aria-hidden="true"></div>
+            <div class="fila-precio"><span class="precio-valor">$75.000</span><div class="cantidad-card"><button class="menos-card" type="button" aria-label="Quitar uno">−</button><span class="qty">1</span><button class="mas-card" type="button" aria-label="Agregar uno">+</button></div></div>
+            <div class="tallas" role="group" aria-label="Talla"><button class="talla" aria-pressed="false" data-talla="XS">XS</button><button class="talla" aria-pressed="false" data-talla="S">S</button><button class="talla" aria-pressed="false" data-talla="M">M</button><button class="talla" aria-pressed="false" data-talla="L">L</button><button class="talla" aria-pressed="false" data-talla="XL">XL</button></div>
+            <p class="msg" aria-live="polite"></p>
+            <div class="compra"><button class="agregar">Agregar</button></div>
+          </div>
+        </article>
+        <article class="producto" data-cat="mujer hombre esenciales" data-id="metalico" data-nombre="Busos metálica" data-color="Negro metálico" data-precio="70000" data-talla="">
+          <div class="foto"><span class="genero">Unisex</span><img src="images/sudadera-metalica.jpg" alt="Busos negro metálico"></div>
+          <div class="info">
+            <h3>Busos metálica</h3>
+            <p class="meta">Unisex · <span class="color-activo">Negro metálico</span></p>
+            <div class="swatches swatches-vacio" aria-hidden="true"></div>
+            <div class="fila-precio"><span class="precio-valor">$70.000</span><div class="cantidad-card"><button class="menos-card" type="button" aria-label="Quitar uno">−</button><span class="qty">1</span><button class="mas-card" type="button" aria-label="Agregar uno">+</button></div></div>
+            <div class="tallas" role="group" aria-label="Talla"><button class="talla" aria-pressed="false" data-talla="XS">XS</button><button class="talla" aria-pressed="false" data-talla="S">S</button><button class="talla" aria-pressed="false" data-talla="M">M</button><button class="talla" aria-pressed="false" data-talla="L">L</button><button class="talla" aria-pressed="false" data-talla="XL">XL</button></div>
+            <p class="msg" aria-live="polite"></p>
+            <div class="compra"><button class="agregar">Agregar</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="nota-catalogo">Selección ilustrativa. Modelos, precios y disponibilidad por confirmar.</p>
+    </div>
+  </section>
+
+  <section class="estilo">
+    <div class="foto" role="img" aria-label="Inspiración de estilo"></div>
+    <div>
+      <p class="eyebrow">Menos, pero mejor combinado</p>
+      <h2 class="serif">Un armario con más posibilidades.</h2>
+      <p>Una camisa abierta, tu camiseta favorita y ese pantalón que combina con todo. El estilo está en cómo lo haces tuyo.</p>
+      <div class="chips"><span>Tonos neutros</span><span>Cortes versátiles</span><span>A tu manera</span></div>
+      <a href="#catalogo" class="btn btn-oscuro">Descubrir esenciales ↗</a>
+    </div>
+  </section>
+
+  <section class="banner-tauro" id="pasos">
+    <p class="eyebrow eyebrow-claro">Confecciones y modas tauro</p>
+    <h2 class="serif">Lo mejor de lo mejor</h2>
+    <p>Pide la tuya y disfruta de la mejor calidad</p>
+    <a href="#catalogo" class="btn">Explorar colección <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+  </section>
+
+  <section class="faq" id="faq">
+    <div>
+      <p class="eyebrow">Antes de elegir</p>
+      <h2 class="serif">Resolvemos tus dudas.</h2>
+      <p>Una buena compra empieza con información clara.</p>
+    </div>
+    <div>
+      <div class="item abierto" aria-expanded="true">
+        <button aria-controls="r1" id="q1">¿Cómo elijo mi talla? <span class="signo" aria-hidden="true">+</span></button>
+        <div class="resp" id="r1" role="region" aria-labelledby="q1">Compara tus medidas de pecho, cintura y cadera con las medidas de la prenda. Pídelas por WhatsApp antes de confirmar.</div>
+      </div>
+      <div class="item" aria-expanded="false">
+        <button aria-controls="r2" id="q2">¿Cuál es el precio y qué colores hay? <span class="signo" aria-hidden="true">+</span></button>
+        <div class="resp" id="r2" role="region" aria-labelledby="q2">El precio y los colores disponibles se confirman por WhatsApp según la prenda y el inventario.</div>
+      </div>
+      <div class="item" aria-expanded="false">
+        <button aria-controls="r3" id="q3">¿Cómo funcionan los envíos y los cambios? <span class="signo" aria-hidden="true">+</span></button>
+        <div class="resp" id="r3" role="region" aria-labelledby="q3">Las condiciones de envío y cambios se acuerdan con la tienda al confirmar el pedido.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="comentarios">
+    <div>
+      <p class="eyebrow">Comunidad Tauro</p>
+      <h2 class="serif">Tu opinión nos importa.</h2>
+      <p>Cuéntanos qué te pareció tu experiencia o comparte una sugerencia para mejorar.</p>
+      <p class="promedio" id="promedio"></p><div id="lista-comentarios"></div><div class="estado" id="estado">
+        <strong>La conversación empieza contigo</strong>
+        <p>Aún no hay comentarios publicados. Comparte tu opinión para iniciar la conversación.</p>
+      </div>
+    </div>
+    <form id="form-comentario">
+      <h3 class="serif" style="font-size:26px;font-weight:400">Escribe tu comentario</h3>
+      <div class="calif-campo"><span class="etiqueta-campo">Tu calificación <span class="obligatorio" aria-hidden="true">*</span></span><div class="estrellas-input" role="radiogroup" aria-label="Calificación de 1 a 5 estrellas"><button type="button" class="estrella" role="radio" aria-checked="false" data-valor="1" aria-label="1 estrella">☆</button><button type="button" class="estrella" role="radio" aria-checked="false" data-valor="2" aria-label="2 estrellas">☆</button><button type="button" class="estrella" role="radio" aria-checked="false" data-valor="3" aria-label="3 estrellas">☆</button><button type="button" class="estrella" role="radio" aria-checked="false" data-valor="4" aria-label="4 estrellas">☆</button><button type="button" class="estrella" role="radio" aria-checked="false" data-valor="5" aria-label="5 estrellas">☆</button></div><span class="ayuda error" id="calif-error"></span></div>
+      <div class="fila">
+        <label>Nombre <span class="obligatorio" aria-hidden="true">*</span>
+          <input type="text" name="nombre" required placeholder="Tu nombre" autocomplete="name">
+        </label>
+        <label>Correo (opcional)
+          <input type="email" name="correo" placeholder="Ej.: nombre@correo.com" autocomplete="email">
+        </label>
+      </div>
+      <label>Comentario <span class="obligatorio" aria-hidden="true">*</span>
+        <textarea name="comentario" required placeholder="Cuéntanos tu experiencia..."></textarea>
+      </label>
+      <p class="ayuda">Tu correo no se mostrará públicamente. Evita compartir datos personales en tu comentario.</p>
+      <button type="submit" class="btn">Publicar comentario ↗</button>
+      <p class="ayuda"><span class="obligatorio">*</span> Campos obligatorios</p>
+    </form>
+  </section>
+
+  
+</main>
+
+<footer id="contacto">
+  <div class="pie-top">
+    <div class="pie-marca">
+      <strong class="pie-nombre">Confecciones Tauro</strong>
+      <p>Ropa para tu día a día. Estilo para ser tú.</p>
+    </div>
+    <div>
+      <h3>EXPLORA</h3>
+      <a href="#catalogo">Novedades</a><a href="#catalogo">Mujer</a><a href="#catalogo">Hombre</a><a href="#catalogo">Esenciales</a>
+    </div>
+    <div>
+      <h3>TE ACOMPAÑAMOS</h3>
+      <a href="#pasos">Cómo comprar</a><a href="#faq">Guía de tallas</a><a href="#faq">Envíos y cambios</a>
+    </div>
+    
+    
+  </div>
+  <div class="legal">
+    <span>© 2026 Confecciones Tauro</span>
+    <span>Prototipo de demostración</span>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/573170238512?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n" aria-label="Escribir por WhatsApp" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1 2.7 11.5 11.5 0 0 0 4.4 3.9c2.2.9 2.6.7 3.1.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3z"/></svg>
+</a>
+
+<!-- Carrito -->
+<div class="velo" id="velo"></div>
+<aside class="carrito" id="carrito" aria-label="Pagar" aria-hidden="true">
+  <header>
+    <h2>Pagar</h2>
+    <button class="icono-btn" id="cerrar-carrito" aria-label="Cerrar">✕</button>
+  </header>
+  <div class="lista" id="lista"></div>
+  <div class="pagos" id="pagos" hidden>
+    <h3>Formas de pago</h3>
+    <div class="metodos" role="radiogroup" aria-label="Formas de pago">
+      <label class="metodo"><input type="radio" name="pago" value="Nequi"><span><strong>Nequi</strong><small>Transferencia al número de la tienda (por confirmar)</small></span></label>
+      <label class="metodo"><input type="radio" name="pago" value="Daviplata"><span><strong>Daviplata</strong><small>Transferencia al número de la tienda (por confirmar)</small></span></label>
+      <label class="metodo"><input type="radio" name="pago" value="Transferencia bancaria"><span><strong>Transferencia bancaria</strong><small>Cuenta por confirmar</small></span></label>
+      <label class="metodo"><input type="radio" name="pago" value="Pago contra entrega"><span><strong>Pago contra entrega</strong><small>Disponible en ciertas zonas (por confirmar)</small></span></label>
+      <label class="metodo"><input type="radio" name="pago" value="Tarjeta"><span><strong>Tarjeta débito o crédito</strong><small>Link de pago que enviamos por WhatsApp</small></span></label>
+    </div>
+  </div>
+  <div class="proceso" id="proceso" hidden></div>
+  <div class="pie-carrito">
+    <div class="fila-total"><span>Total</span><span id="total">$0</span></div>
+    <p class="ayuda" id="nota-pago">Agrega productos para continuar.</p>
+    <button class="btn" id="enviar" disabled>Confirma pago</button>
+  </div>
+</aside>
+
+<div class="visor" id="visor" hidden><div class="visor-caja" role="dialog" aria-modal="true" aria-labelledby="visor-titulo"><button class="icono-btn visor-cerrar" id="visor-cerrar" aria-label="Cerrar">✕</button><div class="visor-foto" id="visor-foto"></div><h3 class="serif" id="visor-titulo"></h3><p id="visor-precio"></p></div></div>
+<div class="aviso-flotante" id="aviso" role="status"></div>
+
+
+
+
+<script src="app.js"></script>
+</body>
+</html>
